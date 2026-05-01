@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 25,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Women's Summer Blouse",
+    "price": 35,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1551163943-3f6a855d1153?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Toddler Overalls",
+    "price": 30,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Men's Leather Jacket",
+    "price": 120,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Women's Floral Maxi",
+    "price": 75,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Kids Red Beanie",
+    "price": 15,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1560640306-0569a987178a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Men's Running Shoes",
+    "price": 95,
+    "category": "Men",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Women's Office Blazer",
+    "price": 110,
+    "category": "Women",
+    "image": "https://images.unsplash.com/photo-1548624149-f9b1859a4864?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Boys Graphic Tee",
+    "price": 20,
+    "category": "Kids",
+    "image": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 1776518175622,
+    "name": "pant",
+    "price": "433",
+    "category": "Men",
+    "image": "///"
+  }
+]
